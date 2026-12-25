@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#2e7d6b">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src https://script.google.com https://*.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>הארכיון של לימור</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="setup" class="screen" hidden>
+  <h1>הארכיון של לימור</h1>
+  <p>הגדרה חד-פעמית. מדביקים כאן את הכתובת המלאה של הארכיון.</p>
+  <label for="addr">הכתובת המלאה</label>
+  <input id="addr" type="password" dir="ltr" autocomplete="off">
+  <p id="setupErr" class="err" role="alert"></p>
+  <button id="setupSave" class="main">שמירה</button>
+  <button id="setupCancel" class="plain" hidden>ביטול</button>
+  <p class="small">הכתובת נשמרת רק בטלפון הזה.</p>
+</section>
+
+<section id="share" class="screen" hidden>
+  <h1>לאן זה שייך?</h1>
+  <p id="preview" dir="auto"></p>
+  <div id="cats"></div>
+  <p id="shareMsg" role="status"></p>
+  <button id="openArchive" class="main" hidden>לפתיחת הארכיון</button>
+  <button id="shareCancel" class="plain">ביטול</button>
+</section>
+
+<section id="archive" hidden></section>
+
+<div id="sendBox" hidden>
+  <button id="sendNow" class="main">לבחור למי לשלוח</button>
+  <button id="sendClose" class="plain">ביטול</button>
+</div>
+
+<footer><span>גרסה 1 · עודכנה 25.12.2026</span><button id="settings">הגדרות</button></footer>
+<script src="app.js"></script>
+</body>
+</html>
